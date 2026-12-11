@@ -567,3 +567,7 @@ git merge upstream/main           # may need conflict resolution if upstream
 The keyword_planner.py file is fully isolated, so conflicts only happen
 in `server.py` (the import line) and `pyproject.toml` (the version).
 Both are trivial to resolve.
+
+## 2026-12-11
+
+Moved hosted rollout history out of the agent contract and retained the current handoff.
